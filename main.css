@@ -1,0 +1,63 @@
+/* Reset mặc định */
+body, h1, h2, p, ul, li, form, label {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Toàn bộ trang */
+body {
+    background-color: #fff;
+    margin: 20px;
+}
+
+/* Tiêu đề chính */
+h1 {
+    font-size: 28px;
+    border-bottom: 2px solid #000;
+    margin-bottom: 20px;
+}
+
+/* Phần Tasks */
+h2 {
+    font-size: 20px;
+    color: #cc6600; 
+    margin: 15px 0 10px 0;
+}
+
+ul, ol {
+    margin: 10px 0 20px 30px;
+}
+
+label {
+    margin-left: 20px;
+}
+/* Form thêm và xóa task */
+form {
+    margin: 10px 0 20px 0;
+}
+
+/* Input và select */
+input[type="text"], select {
+    padding: 5px;
+    font-size: 14px;
+    margin-right: 10px;
+    border: 1px solid #999;
+    border-radius: 3px;
+}
+
+/* Nút bấm */
+input[type="submit"], button {
+    padding: 5px 12px;
+    margin-top: 5px;
+    margin-left: 33px;
+    font-size: 14px;
+    border: 1px solid #666;
+    border-radius: 3px;
+    background-color: #eee;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #ddd;
+}
